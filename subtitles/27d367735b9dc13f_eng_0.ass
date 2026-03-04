@@ -1,0 +1,350 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.89,0:00:08.13,Default,,0,0,0,,[crickets chirping]
+Dialogue: 0,0:00:08.21,0:00:09.45,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:00:09.53,0:00:11.25,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:00:18.97,0:00:21.01,Default,,0,0,0,,[dogs barking]
+Dialogue: 0,0:00:24.17,0:00:25.41,Default,,0,0,0,,[crash]
+Dialogue: 0,0:00:34.85,0:00:37.17,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:39.05,0:00:41.49,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:43.21,0:00:47.41,Default,,0,0,0,,IJ' When there's trouble\Nyou know who to call {\i1}N{\i0}
+Dialogue: 0,0:00:47.49,0:00:48.89,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:00:48.97,0:00:53.21,Default,,0,0,0,,IJ' From their tower\Nthey can see it all IJ'
+Dialogue: 0,0:00:53.29,0:00:54.61,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:00:54.69,0:00:57.41,Default,,0,0,0,,IJ' When there's evil\Non the attack N'
+Dialogue: 0,0:00:57.49,0:01:00.01,Default,,0,0,0,,IJ' You can rest knowing\Nthey got your back IJ'
+Dialogue: 0,0:01:00.09,0:01:04.41,Default,,0,0,0,,H' 'Cause when the world needs\Nheroes on patrol {\i1}H'{\i0}
+Dialogue: 0,0:01:04.49,0:01:06.41,Default,,0,0,0,,{\i1}N{\i0} Teen Titans go IJ'
+Dialogue: 0,0:01:08.33,0:01:12.53,Default,,0,0,0,,H' With their superpowers\Nthey unite {\i1}N{\i0}
+Dialogue: 0,0:01:12.61,0:01:13.97,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:01:14.05,0:01:18.05,Default,,0,0,0,,H' Never met a villain\Nthat they liked N'
+Dialogue: 0,0:01:18.13,0:01:19.53,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:01:19.61,0:01:22.29,Default,,0,0,0,,IJ' They've got the bad\Nguys on the run {\i1}H'{\i0}
+Dialogue: 0,0:01:22.37,0:01:24.97,Default,,0,0,0,,IJ' They never stop till\Nthe job gets done IJ'
+Dialogue: 0,0:01:25.05,0:01:29.49,Default,,0,0,0,,IJ' 'Cause when the world\Nis losing all control IJ'
+Dialogue: 0,0:01:29.57,0:01:32.13,Default,,0,0,0,,{\i1}N{\i0} Teen Titans go IJ'
+Dialogue: 0,0:01:33.37,0:01:35.05,Default,,0,0,0,,IJ' One two three four go {\i1}H'{\i0}
+Dialogue: 0,0:01:35.13,0:01:36.45,Default,,0,0,0,,IJ' Teen Titans NH'
+Dialogue: 0,0:01:39.41,0:01:41.21,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:55.13,0:01:56.81,Default,,0,0,0,,[shouts]\NWhoa!
+Dialogue: 0,0:01:57.93,0:01:59.01,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:02:00.89,0:02:02.85,Default,,0,0,0,,[growls]\NBeast Boy!
+Dialogue: 0,0:02:03.21,0:02:05.65,Default,,0,0,0,,Heh. Guess I should've\Nknocked first.
+Dialogue: 0,0:02:06.29,0:02:08.85,Default,,0,0,0,,So, what's up, Cyborg?\NWorkin' on your car?
+Dialogue: 0,0:02:08.93,0:02:10.93,Default,,0,0,0,,Bet you could use\Na few extra hands.
+Dialogue: 0,0:02:11.01,0:02:12.37,Default,,0,0,0,,Nah, I can handle it.
+Dialogue: 0,0:02:12.45,0:02:14.09,Default,,0,0,0,,Besides, some of these\Ntools are kind of--
+Dialogue: 0,0:02:14.17,0:02:15.33,Default,,0,0,0,,Ooh, what's this do?
+Dialogue: 0,0:02:16.09,0:02:17.89,Default,,0,0,0,,[stammering]
+Dialogue: 0,0:02:17.97,0:02:20.57,Default,,0,0,0,,[screams]
+Dialogue: 0,0:02:22.65,0:02:24.21,Default,,0,0,0,,Oops. Heh.
+Dialogue: 0,0:02:24.29,0:02:27.49,Default,,0,0,0,,Maybe you should go\Nhelp somebody else.
+Dialogue: 0,0:02:29.65,0:02:31.41,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:02:31.49,0:02:33.25,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:02:33.97,0:02:36.53,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:02:39.09,0:02:41.17,Default,,0,0,0,,-[shouts]\N-Hey, Robin.
+Dialogue: 0,0:02:41.25,0:02:43.41,Default,,0,0,0,,[thud]\N[grOans]
+Dialogue: 0,0:02:45.97,0:02:48.17,Default,,0,0,0,,Need a workout buddy?
+Dialogue: 0,0:02:48.25,0:02:49.21,Default,,0,0,0,,Sorry, Beast Boy,
+Dialogue: 0,0:02:49.61,0:02:51.61,Default,,0,0,0,,but this is really\Nmore of a solo thing.
+Dialogue: 0,0:02:51.69,0:02:53.05,Default,,0,0,0,,You Okay?
+Dialogue: 0,0:02:53.45,0:02:55.01,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:02:56.37,0:02:59.29,Default,,0,0,0,,{\i1}[Raven]\NAzarath Metrion Zinthos.{\i0}
+Dialogue: 0,0:02:59.37,0:03:01.81,Default,,0,0,0,,Tell me, Raven,\Ndoes it always take so long
+Dialogue: 0,0:03:01.89,0:03:03.37,Default,,0,0,0,,to contact the spirit world?
+Dialogue: 0,0:03:03.65,0:03:07.37,Default,,0,0,0,,Not always, Starfire,\Nbut it does require intense focus.
+Dialogue: 0,0:03:07.65,0:03:09.13,Default,,0,0,0,,Absolute quiet, and--
+Dialogue: 0,0:03:09.21,0:03:10.57,Default,,0,0,0,,Dudes!
+Dialogue: 0,0:03:10.65,0:03:11.69,Default,,0,0,0,,[both scream]
+Dialogue: 0,0:03:12.53,0:03:13.49,Default,,0,0,0,,Check it out.
+Dialogue: 0,0:03:13.57,0:03:16.41,Default,,0,0,0,,If I can eat 29 pounds of tofu\Nin under an hour,
+Dialogue: 0,0:03:16.49,0:03:17.77,Default,,0,0,0,,I'll set a new world record.
+Dialogue: 0,0:03:18.09,0:03:20.13,Default,,0,0,0,,Wanna be my official witnesses?
+Dialogue: 0,0:03:20.21,0:03:21.93,Default,,0,0,0,,-Um...
+Dialogue: 0,0:03:25.85,0:03:29.93,Default,,0,0,0,,Okay, well, if, uh, nobody needs me,\NI'm heading downtown.
+Dialogue: 0,0:03:30.21,0:03:32.89,Default,,0,0,0,,Crazy party in the big city.
+Dialogue: 0,0:03:32.97,0:03:35.01,Default,,0,0,0,,Anybody wanna come with?
+Dialogue: 0,0:03:35.89,0:03:38.05,Default,,0,0,0,,Yes? No?
+Dialogue: 0,0:03:38.81,0:03:40.81,Default,,0,0,0,,AnybOdY?\N[echoing]
+Dialogue: 0,0:03:42.37,0:03:44.85,Default,,0,0,0,,[melancholy music]
+Dialogue: 0,0:03:48.77,0:03:51.25,Default,,0,0,0,,Crazy party-
+Dialogue: 0,0:03:52.09,0:03:54.65,Default,,0,0,0,,There's got to be somebody\Nwho wants to hang out with me.
+Dialogue: 0,0:03:54.73,0:03:56.73,Default,,0,0,0,,Uaughter]
+Dialogue: 0,0:04:01.33,0:04:03.21,Default,,0,0,0,,Please let them be somebody.
+Dialogue: 0,0:04:06.17,0:04:07.61,Default,,0,0,0,,Hello, ladies.
+Dialogue: 0,0:04:07.69,0:04:10.65,Default,,0,0,0,,Wanna go for a spin on my moped?
+Dialogue: 0,0:04:10.73,0:04:12.33,Default,,0,0,0,,You? On a moped?
+Dialogue: 0,0:04:12.41,0:04:15.05,Default,,0,0,0,,No, but I'm saving up.
+Dialogue: 0,0:04:15.93,0:04:17.69,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:17.97,0:04:20.29,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:04:22.85,0:04:24.41,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:25.41,0:04:28.53,Default,,0,0,0,,-Aww. Oh, he's so sweet!\N-He's so cute!
+Dialogue: 0,0:04:28.61,0:04:31.61,Default,,0,0,0,,-He's so sweet!\N-Good boy!
+Dialogue: 0,0:04:32.01,0:04:33.29,Default,,0,0,0,,Lucky dogs.
+Dialogue: 0,0:04:33.37,0:04:35.05,Default,,0,0,0,,Sure wish I was...
+Dialogue: 0,0:04:35.13,0:04:36.57,Default,,0,0,0,,Okay, duh!
+Dialogue: 0,0:04:37.85,0:04:40.01,Default,,0,0,0,,[barking]
+Dialogue: 0,0:04:42.21,0:04:44.13,Default,,0,0,0,,Um, why is that dog green?
+Dialogue: 0,0:04:44.21,0:04:47.49,Default,,0,0,0,,And, ew, it smells\Nlike old pizza.
+Dialogue: 0,0:04:47.57,0:04:50.09,Default,,0,0,0,,Shoo, yucky dog.\NGet away.
+Dialogue: 0,0:04:50.17,0:04:51.81,Default,,0,0,0,,-Go.\N-[whimpers]
+Dialogue: 0,0:04:54.09,0:04:55.21,Default,,0,0,0,,[barks]
+Dialogue: 0,0:04:57.33,0:04:59.05,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:05:03.45,0:05:05.29,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:05:15.93,0:05:18.05,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:05:19.25,0:05:21.17,Default,,0,0,0,,-Trouble.\N-Where is Beast Boy?
+Dialogue: 0,0:05:21.25,0:05:24.05,Default,,0,0,0,,No time to find out.\NTitans, go!
+Dialogue: 0,0:05:28.37,0:05:29.97,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:05:30.05,0:05:31.25,Default,,0,0,0,,[dog whimpering in distance]
+Dialogue: 0,0:05:33.61,0:05:34.81,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:05:42.05,0:05:43.77,Default,,0,0,0,,[spaceship engine revving]
+Dialogue: 0,0:05:54.45,0:05:56.21,Default,,0,0,0,,[Deep {\i1}voice]\NBad dog.{\i0}
+Dialogue: 0,0:05:56.29,0:05:59.57,Default,,0,0,0,,{\i1}You should not try to escape.{\i0}
+Dialogue: 0,0:06:03.13,0:06:06.53,Default,,0,0,0,,Um, you sure you got\Nthe right dog?
+Dialogue: 0,0:06:19.13,0:06:22.09,Default,,0,0,0,,Word is it was some\Nkind of flying saucer.
+Dialogue: 0,0:06:22.17,0:06:24.33,Default,,0,0,0,,Whatever it was,\Nmy sensors can't track it.
+Dialogue: 0,0:06:24.41,0:06:26.13,Default,,0,0,0,,Didn't leave any kind of trail.
+Dialogue: 0,0:06:26.21,0:06:29.01,Default,,0,0,0,,But it did leave this.\NSomething got zapped.
+Dialogue: 0,0:06:29.09,0:06:30.53,Default,,0,0,0,,Question is, what?
+Dialogue: 0,0:06:31.49,0:06:32.45,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:33.61,0:06:34.77,Default,,0,0,0,,Beast Boy!
+Dialogue: 0,0:06:37.41,0:06:39.97,Default,,0,0,0,,It's B.B.'s, alright.\NSmells like tofu.
+Dialogue: 0,0:06:40.05,0:06:43.57,Default,,0,0,0,,Oh! I fear our friend\Nhas gotten the zap.
+Dialogue: 0,0:06:43.65,0:06:45.45,Default,,0,0,0,,'[barks]\N'[9I'unts]
+Dialogue: 0,0:06:48.01,0:06:50.17,Default,,0,0,0,,He looks fine to me.
+Dialogue: 0,0:06:50.25,0:06:52.53,Default,,0,0,0,,Beast Boy.\NYou are unharmed.
+Dialogue: 0,0:06:52.61,0:06:53.61,Default,,0,0,0,,Where have you been?
+Dialogue: 0,0:06:53.69,0:06:55.01,Default,,0,0,0,,Did you get a look at the UFO?
+Dialogue: 0,0:06:55.09,0:06:56.09,Default,,0,0,0,,[barks]
+Dialogue: 0,0:06:56.17,0:06:57.49,Default,,0,0,0,,Ugh.
+Dialogue: 0,0:06:57.57,0:07:00.61,Default,,0,0,0,,Don't make me send you\Nto another dimension.
+Dialogue: 0,0:07:03.93,0:07:05.69,Default,,0,0,0,,Alright, Beast Boy.\NQuit fooling around!
+Dialogue: 0,0:07:05.77,0:07:07.57,Default,,0,0,0,,We've got work to do.\NBeast Boy!
+Dialogue: 0,0:07:10.89,0:07:14.53,Default,,0,0,0,,Friend, why will you not resume\Nhuman form and speak with us?
+Dialogue: 0,0:07:14.61,0:07:16.17,Default,,0,0,0,,Maybe he can't.
+Dialogue: 0,0:07:16.25,0:07:17.97,Default,,0,0,0,,Maybe something's\Nwrong with him.
+Dialogue: 0,0:07:19.53,0:07:20.81,Default,,0,0,0,,That's strange.
+Dialogue: 0,0:07:22.61,0:07:25.01,Default,,0,0,0,,[barking]
+Dialogue: 0,0:07:25.09,0:07:27.65,Default,,0,0,0,,Yep, definitely something\Nwrong with him.
+Dialogue: 0,0:07:31.93,0:07:33.21,Default,,0,0,0,,Where did he go?
+Dialogue: 0,0:07:33.29,0:07:34.97,Default,,0,0,0,,And what did he do to that car?
+Dialogue: 0,0:07:35.05,0:07:37.37,Default,,0,0,0,,Wh°? Why? Where?\NMy bumper!
+Dialogue: 0,0:07:37.45,0:07:39.41,Default,,0,0,0,,[crying]
+Dialogue: 0,0:07:39.49,0:07:40.45,Default,,0,0,0,,Split up and search.
+Dialogue: 0,0:07:40.53,0:07:43.89,Default,,0,0,0,,Start with Beast Boy's usual hangouts\Nand fan out from there.
+Dialogue: 0,0:07:46.93,0:07:49.13,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:08:04.69,0:08:06.65,Default,,0,0,0,,[sirens]\N[horn honks]
+Dialogue: 0,0:08:09.89,0:08:12.21,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:08:45.29,0:08:47.61,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:08:51.45,0:08:54.01,Default,,0,0,0,,Careful, everybody.\NWe don't want to hurt him.
+Dialogue: 0,0:08:54.09,0:08:55.97,Default,,0,0,0,,Speak for yourself.
+Dialogue: 0,0:08:56.41,0:08:58.57,Default,,0,0,0,,Ugh! What is that smell?
+Dialogue: 0,0:08:58.65,0:09:01.21,Default,,0,0,0,,Dog Boy here confused me\Nwith a fire hydrant.
+Dialogue: 0,0:09:03.41,0:09:05.09,Default,,0,0,0,,Easy, Beast Boy.
+Dialogue: 0,0:09:05.17,0:09:06.61,Default,,0,0,0,,We just want to help.
+Dialogue: 0,0:09:07.01,0:09:08.41,Default,,0,0,0,,[burps]
+Dialogue: 0,0:09:10.13,0:09:11.49,Default,,0,0,0,,[All]\NEw!
+Dialogue: 0,0:09:17.01,0:09:18.37,Default,,0,0,0,,Uh...
+Dialogue: 0,0:09:19.33,0:09:21.13,Default,,0,0,0,,Okay.
+Dialogue: 0,0:09:21.21,0:09:25.21,Default,,0,0,0,,I'm gonna go out on a limb here\Nand say that isn't Beast Boy.
+Dialogue: 0,0:09:25.29,0:09:27.53,Default,,0,0,0,,And if that's not Beast Boy...
+Dialogue: 0,0:09:27.61,0:09:29.09,Default,,0,0,0,,Then where could he be?
+Dialogue: 0,0:09:30.49,0:09:32.05,Default,,0,0,0,,{\i1}[Beast{\i0} Boy]\N{\i1}Dude, for the last time,{\i0}
+Dialogue: 0,0:09:32.65,0:09:35.65,Default,,0,0,0,,I [grunts]\Nam not your dog! Ugh!
+Dialogue: 0,0:09:35.73,0:09:37.81,Default,,0,0,0,,'[9l'unts]\N{gasps}
+Dialogue: 0,0:09:38.41,0:09:41.33,Default,,0,0,0,,You are funny!\NSoto likes you.
+Dialogue: 0,0:09:41.41,0:09:44.33,Default,,0,0,0,,Okay, I didn't want\Nto have to do this, but...
+Dialogue: 0,0:09:44.41,0:09:46.85,Default,,0,0,0,,[roars]
+Dialogue: 0,0:09:46.93,0:09:48.33,Default,,0,0,0,,[buzzes]
+Dialogue: 0,0:09:55.69,0:09:58.65,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:10:02.45,0:10:03.77,Default,,0,0,0,,[braying]
+Dialogue: 0,0:10:03.85,0:10:05.53,Default,,0,0,0,,[chattering]
+Dialogue: 0,0:10:07.57,0:10:08.53,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:10:13.65,0:10:16.61,Default,,0,0,0,,-[Squawks]\N'[|aughs]
+Dialogue: 0,0:10:19.05,0:10:20.69,Default,,0,0,0,,You are not Soto's dog.
+Dialogue: 0,0:10:20.77,0:10:23.17,Default,,0,0,0,,You are better than Soto's dog.
+Dialogue: 0,0:10:23.53,0:10:24.69,Default,,0,0,0,,[Shouts]\N[Qrunts]
+Dialogue: 0,0:10:26.65,0:10:29.49,Default,,0,0,0,,Oh! Uh, thanks.
+Dialogue: 0,0:10:32.21,0:10:34.21,Default,,0,0,0,,You can change into any pet?
+Dialogue: 0,0:10:34.29,0:10:36.33,Default,,0,0,0,,Any pet Soto asks?
+Dialogue: 0,0:10:36.41,0:10:39.33,Default,,0,0,0,,Well, I don't like\Nto brag, but...
+Dialogue: 0,0:10:39.41,0:10:40.61,Default,,0,0,0,,Change!
+Dialogue: 0,0:10:40.69,0:10:43.33,Default,,0,0,0,,If I do, will you let me go?
+Dialogue: 0,0:10:43.41,0:10:45.01,Default,,0,0,0,,Mm-hmm. Mm-hmm.
+Dialogue: 0,0:10:48.45,0:10:51.41,Default,,0,0,0,,[Qiggles]\NChange!
+Dialogue: 0,0:10:51.49,0:10:54.25,Default,,0,0,0,,Uh, hello? Aren't we\Nforgetting something?
+Dialogue: 0,0:10:57.09,0:11:00.05,Default,,0,0,0,,Bad dog! Soto said change!
+Dialogue: 0,0:11:00.13,0:11:01.57,Default,,0,0,0,,And Beast Boy said...
+Dialogue: 0,0:11:01.65,0:11:04.13,Default,,0,0,0,,{electricity crackling]\N-[groaning]
+Dialogue: 0,0:11:04.21,0:11:05.81,Default,,0,0,0,,Happy now?\N[whistles]
+Dialogue: 0,0:11:06.21,0:11:09.49,Default,,0,0,0,,Change.\NHaughs]
+Dialogue: 0,0:11:09.57,0:11:10.53,Default,,0,0,0,,Change!
+Dialogue: 0,0:11:10.61,0:11:14.57,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:11:15.09,0:11:16.41,Default,,0,0,0,,Change!
+Dialogue: 0,0:11:17.21,0:11:18.37,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:11:19.25,0:11:21.09,Default,,0,0,0,,You're the best dog ever!
+Dialogue: 0,0:11:21.17,0:11:24.25,Default,,0,0,0,,And now\Nyou are Soto's new dog.
+Dialogue: 0,0:11:26.57,0:11:27.53,Default,,0,0,0,,Say what?
+Dialogue: 0,0:11:27.61,0:11:29.65,Default,,0,0,0,,Dude, I am nobody's pet.
+Dialogue: 0,0:11:31.93,0:11:35.25,Default,,0,0,0,,You do not like Soto's ship?
+Dialogue: 0,0:11:35.33,0:11:37.85,Default,,0,0,0,,You do not like Soto?
+Dialogue: 0,0:11:37.93,0:11:39.17,Default,,0,0,0,,Um...
+Dialogue: 0,0:11:39.81,0:11:41.97,Default,,0,0,0,,Good dog! [laughs]
+Dialogue: 0,0:11:42.05,0:11:43.81,Default,,0,0,0,,Now we go home.
+Dialogue: 0,0:11:44.45,0:11:45.61,Default,,0,0,0,,Home?
+Dialogue: 0,0:11:47.05,0:11:50.13,Default,,0,0,0,,Soto's planet,\Non far side of galaxy.
+Dialogue: 0,0:11:50.89,0:11:51.97,Default,,0,0,0,,[gulps]
+Dialogue: 0,0:12:00.13,0:12:01.73,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:12:04.01,0:12:05.33,Default,,0,0,0,,[barks]
+Dialogue: 0,0:12:07.73,0:12:09.81,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:12:14.53,0:12:16.89,Default,,0,0,0,,Remind me again\Nwhy we're chasing this thing?
+Dialogue: 0,0:12:16.97,0:12:19.17,Default,,0,0,0,,The creature is not\Nof this Earth.
+Dialogue: 0,0:12:19.25,0:12:21.29,Default,,0,0,0,,And neither is the UFO.
+Dialogue: 0,0:12:21.37,0:12:22.93,Default,,0,0,0,,The alien ship\Nmust have come here
+Dialogue: 0,0:12:23.01,0:12:24.29,Default,,0,0,0,,looking for the green dog.
+Dialogue: 0,0:12:24.37,0:12:26.97,Default,,0,0,0,,And captured\Nour green friend instead.
+Dialogue: 0,0:12:27.05,0:12:29.77,Default,,0,0,0,,So, if we ever wanna find\NBeast Boy...
+Dialogue: 0,0:12:29.85,0:12:32.53,Default,,0,0,0,,We have to catch that dog.\NWe need a plan.
+Dialogue: 0,0:12:32.97,0:12:34.77,Default,,0,0,0,,Or maybe\Nwe just need some bait.
+Dialogue: 0,0:12:38.37,0:12:39.65,Default,,0,0,0,,What?
+Dialogue: 0,0:12:40.33,0:12:43.01,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:12:43.57,0:12:45.25,Default,,0,0,0,,[Raven clears throat]
+Dialogue: 0,0:12:45.69,0:12:48.41,Default,,0,0,0,,[sighs] Here, doggy-
+Dialogue: 0,0:12:48.49,0:12:51.41,Default,,0,0,0,,Here, dOQQY, (10993!-
+Dialogue: 0,0:12:54.09,0:12:55.37,Default,,0,0,0,,[barks]
+Dialogue: 0,0:12:57.29,0:12:58.33,Default,,0,0,0,,[yelps]
+Dialogue: 0,0:12:59.89,0:13:01.97,Default,,0,0,0,,[growling]
+Dialogue: 0,0:13:02.77,0:13:03.81,Default,,0,0,0,,Sorry, Fido.
+Dialogue: 0,0:13:04.13,0:13:06.29,Default,,0,0,0,,When Cyborg builds it,\Nnobody breaks it.
+Dialogue: 0,0:13:06.37,0:13:08.73,Default,,0,0,0,,So, now that we've got him...
+Dialogue: 0,0:13:08.81,0:13:11.65,Default,,0,0,0,,We just have to figure out\Nhow he can lead us to the spaceship.
+Dialogue: 0,0:13:12.09,0:13:15.21,Default,,0,0,0,,I could run a chemical analysis\Non his fur, see where he's been.
+Dialogue: 0,0:13:15.29,0:13:16.97,Default,,0,0,0,,I can do a molecular scan.
+Dialogue: 0,0:13:17.05,0:13:19.01,Default,,0,0,0,,Maybe he and the ship\Nhave the same isotopic signature.
+Dialogue: 0,0:13:19.09,0:13:20.73,Default,,0,0,0,,Perhaps you could use\Nyour powers
+Dialogue: 0,0:13:20.81,0:13:22.29,Default,,0,0,0,,to communicate\Nwith the creature.
+Dialogue: 0,0:13:22.73,0:13:25.37,Default,,0,0,0,,I'm still getting his drool\Noff my face.
+Dialogue: 0,0:13:25.45,0:13:28.09,Default,,0,0,0,,I don't want him anywhere\Nnear my brain.
+Dialogue: 0,0:13:28.17,0:13:29.73,Default,,0,0,0,,[dQQI\NUh, pardon me.
+Dialogue: 0,0:13:31.69,0:13:34.05,Default,,0,0,0,,But I believe we might be able\Nto help one another.
+Dialogue: 0,0:13:35.33,0:13:39.09,Default,,0,0,0,,Okay. Am I the only\None who heard that?
+Dialogue: 0,0:13:39.17,0:13:41.41,Default,,0,0,0,,You talk?\NDogs don't talk.
+Dialogue: 0,0:13:41.85,0:13:43.97,Default,,0,0,0,,Perhaps not on your planet,\Nmy dear fellow.
+Dialogue: 0,0:13:44.05,0:13:46.05,Default,,0,0,0,,Now, if you'll agree to release me,
+Dialogue: 0,0:13:46.13,0:13:47.49,Default,,0,0,0,,lwould be happy to help you\Nlocate
+Dialogue: 0,0:13:47.57,0:13:49.73,Default,,0,0,0,,my odious former master.
+Dialogue: 0,0:13:49.81,0:13:51.97,Default,,0,0,0,,After I escaped his ship,\Nhe pursued me here
+Dialogue: 0,0:13:52.05,0:13:54.29,Default,,0,0,0,,and mistakenly captured\Nanother green dog.
+Dialogue: 0,0:13:54.37,0:13:56.05,Default,,0,0,0,,Your "Beast Boy," I presume.
+Dialogue: 0,0:13:56.13,0:13:59.25,Default,,0,0,0,,And you didn't tell us\Nthis earlier because...
+Dialogue: 0,0:13:59.33,0:14:01.37,Default,,0,0,0,,I was having too much fun.
+Dialogue: 0,0:14:04.81,0:14:06.97,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:14:07.05,0:14:09.89,Default,,0,0,0,,Engines ready.\NHang on, new dog.
+Dialogue: 0,0:14:09.97,0:14:11.65,Default,,0,0,0,,-Time to go home.\N-[straining]
+Dialogue: 0,0:14:11.73,0:14:13.85,Default,,0,0,0,,lam home.
+Dialogue: 0,0:14:13.93,0:14:16.13,Default,,0,0,0,,Now let me go!
+Dialogue: 0,0:14:21.85,0:14:22.81,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:22.89,0:14:24.97,Default,,0,0,0,,[straining]
+Dialogue: 0,0:14:30.29,0:14:31.77,Default,,0,0,0,,Bye-bye.
+Dialogue: 0,0:14:34.61,0:14:36.65,Default,,0,0,0,,[sighs]\NSee ya.
+Dialogue: 0,0:14:38.89,0:14:40.73,Default,,0,0,0,,-[ship groaning]\N-Huh? Whoa.
+Dialogue: 0,0:14:42.25,0:14:43.37,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:44.21,0:14:46.53,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:14:47.97,0:14:51.29,Default,,0,0,0,,No! Soto want up, not down!
+Dialogue: 0,0:14:55.21,0:14:57.69,Default,,0,0,0,,[straining]
+Dialogue: 0,0:15:08.09,0:15:09.85,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:15:19.29,0:15:21.61,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:15:24.61,0:15:27.21,Default,,0,0,0,,Hang on, Beast Boy.\NWe're going to get you out.
+Dialogue: 0,0:15:27.97,0:15:31.13,Default,,0,0,0,,Azarath Metrion Zinthos.
+Dialogue: 0,0:15:34.57,0:15:35.85,Default,,0,0,0,,No!
+Dialogue: 0,0:15:36.89,0:15:39.29,Default,,0,0,0,,New dog belongs to Soto.
+Dialogue: 0,0:15:39.37,0:15:40.77,Default,,0,0,0,,You go now.
+Dialogue: 0,0:15:40.85,0:15:43.37,Default,,0,0,0,,I'm thinking you're the one\Nwho's gotta go.
+Dialogue: 0,0:15:43.93,0:15:45.41,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:15:45.49,0:15:46.73,Default,,0,0,0,,Titans, move!
+Dialogue: 0,0:15:46.81,0:15:48.29,Default,,0,0,0,,L3" grunt]
+Dialogue: 0,0:15:54.29,0:15:56.33,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:15:56.41,0:15:58.25,Default,,0,0,0,,Soto smash!
+Dialogue: 0,0:15:59.61,0:16:01.33,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:16:03.57,0:16:06.41,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:16:12.41,0:16:13.89,Default,,0,0,0,,No!
+Dialogue: 0,0:16:16.85,0:16:18.09,Default,,0,0,0,,[all gasp]
+Dialogue: 0,0:16:18.17,0:16:20.33,Default,,0,0,0,,[roars]
+Dialogue: 0,0:16:27.89,0:16:29.81,Default,,0,0,0,,[Qrunts]\NMy dog!
+Dialogue: 0,0:16:34.17,0:16:35.93,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:39.01,0:16:40.13,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:16:41.61,0:16:42.89,Default,,0,0,0,,[Soto grunts]
+Dialogue: 0,0:16:45.17,0:16:47.81,Default,,0,0,0,,Why didn't you just\Nhand him a laser cannon?
+Dialogue: 0,0:16:51.17,0:16:52.41,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:16:59.89,0:17:02.29,Default,,0,0,0,,[crying]
+Dialogue: 0,0:17:05.33,0:17:07.65,Default,,0,0,0,,[both shouting]
+Dialogue: 0,0:17:20.21,0:17:21.85,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:17:23.33,0:17:25.13,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:29.17,0:17:31.29,Default,,0,0,0,,[roars]
+Dialogue: 0,0:17:33.53,0:17:34.97,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:42.85,0:17:43.89,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:17:44.29,0:17:45.45,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:17:45.53,0:17:46.65,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:17:50.33,0:17:52.69,Default,,0,0,0,,We've hit him with everything,\Nand it's still not enough.
+Dialogue: 0,0:17:52.77,0:17:54.17,Default,,0,0,0,,We need more. We need...
+Dialogue: 0,0:17:54.25,0:17:55.49,Default,,0,0,0,,[elephant trumpets]
+Dialogue: 0,0:18:00.17,0:18:01.49,Default,,0,0,0,,You rang?
+Dialogue: 0,0:18:05.17,0:18:08.13,Default,,0,0,0,,Bad dog!\NSoto will punish!
+Dialogue: 0,0:18:08.21,0:18:10.53,Default,,0,0,0,,[clicking]
+Dialogue: 0,0:18:12.09,0:18:14.01,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:18:19.49,0:18:21.09,Default,,0,0,0,,[roars]
+Dialogue: 0,0:18:21.17,0:18:22.29,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:30.93,0:18:32.41,Default,,0,0,0,,[shouts]
+Dialogue: 0,0:18:34.21,0:18:36.01,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:39.05,0:18:40.85,Default,,0,0,0,,[sobbing]
+Dialogue: 0,0:18:47.17,0:18:49.17,Default,,0,0,0,,Sit. Stay.
+Dialogue: 0,0:18:49.57,0:18:51.57,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:18:53.21,0:18:56.29,Default,,0,0,0,,Doggy!\NYou came back!
+Dialogue: 0,0:18:56.73,0:18:57.85,Default,,0,0,0,,On the contrary.
+Dialogue: 0,0:18:57.93,0:19:00.17,Default,,0,0,0,,Iam only here\Nto retrieve my squeaky toys.
+Dialogue: 0,0:19:00.25,0:19:03.09,Default,,0,0,0,,I refuse to be your pet\Nanylongen
+Dialogue: 0,0:19:03.17,0:19:04.93,Default,,0,0,0,,[gasps]\NOkay.
+Dialogue: 0,0:19:05.01,0:19:09.17,Default,,0,0,0,,Soto will be the doggy now,\Nand you will be the master.
+Dialogue: 0,0:19:09.25,0:19:11.25,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:19:11.33,0:19:12.89,Default,,0,0,0,,[barks]
+Dialogue: 0,0:19:12.97,0:19:16.13,Default,,0,0,0,,What? Oh, my. That tickles.
+Dialogue: 0,0:19:16.21,0:19:18.65,Default,,0,0,0,,Okay. Weird.
+Dialogue: 0,0:19:18.73,0:19:20.17,Default,,0,0,0,,Better him than me.
+Dialogue: 0,0:19:20.25,0:19:23.01,Default,,0,0,0,,[barking]
+Dialogue: 0,0:19:23.09,0:19:26.37,Default,,0,0,0,,[whistle] Come along, Soto.\NTime to go home.
+Dialogue: 0,0:19:26.45,0:19:28.45,Default,,0,0,0,,Bow wow!\N[laughs]
+Dialogue: 0,0:19:28.53,0:19:30.13,Default,,0,0,0,,Bow wow!
+Dialogue: 0,0:19:31.73,0:19:33.85,Default,,0,0,0,,[Soto laughing]
+Dialogue: 0,0:19:38.65,0:19:40.21,Default,,0,0,0,,[Robin]\NAll right, Beast Boy!
+Dialogue: 0,0:19:40.29,0:19:41.53,Default,,0,0,0,,Welcome back.
+Dialogue: 0,0:19:41.61,0:19:42.89,Default,,0,0,0,,Gimme some love, dog.
+Dialogue: 0,0:19:42.97,0:19:44.05,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:19:44.41,0:19:48.33,Default,,0,0,0,,[sighs] I am elated to see you.\NWe have all missed you so.
+Dialogue: 0,0:19:48.77,0:19:51.09,Default,,0,0,0,,You guys really missed me?
+Dialogue: 0,0:19:51.17,0:19:54.21,Default,,0,0,0,,Absolutely. Who else is going\Nto help me wax the T-Car?
+Dialogue: 0,0:19:54.29,0:19:55.69,Default,,0,0,0,,And spar with me\Nin the gym?
+Dialogue: 0,0:19:56.05,0:19:58.05,Default,,0,0,0,,And eat nauseating amounts\Nof tofu
+Dialogue: 0,0:19:58.13,0:19:59.73,Default,,0,0,0,,while Raven and I watch?
+Dialogue: 0,0:19:59.81,0:20:03.13,Default,,0,0,0,,Uh, how about we all\Njust go for pizza?
+Dialogue: 0,0:20:03.53,0:20:05.05,Default,,0,0,0,,Sounds good to me.
+Dialogue: 0,0:20:06.97,0:20:09.01,Default,,0,0,0,,[Robin] Beast Boy?\NAren't you coming?
+Dialogue: 0,0:20:09.09,0:20:11.21,Default,,0,0,0,,Thanks, but if it's cool\Nwith you guys,
+Dialogue: 0,0:20:11.61,0:20:14.21,Default,,0,0,0,,I've kind of had enough\Nattention for one day.
+Dialogue: 0,0:20:21.13,0:20:24.13,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:20:32.29,0:20:35.01,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:35.09,0:20:37.85,Default,,0,0,0,,IJ' Teen Titans let's go N'
+Dialogue: 0,0:20:37.93,0:20:40.65,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:40.73,0:20:43.41,Default,,0,0,0,,{\i1}N{\i0} Teen Titans let's go! {\i1}H'{\i0}
+Dialogue: 0,0:20:43.49,0:20:46.25,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:20:46.33,0:20:48.85,Default,,0,0,0,,{\i1}N{\i0} Teen Titans let's go! {\i1}H'{\i0}
